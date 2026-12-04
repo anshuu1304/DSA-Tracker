@@ -1,19 +1,15 @@
 class Solution:
     def removeDuplicates(self, s: str) -> str:
-
+        
         stk = []
 
-        for i in range(len(s)):
+        for ch in s:
 
-            if len(stk)==0:
-                stk.append(s[i])
-                i+=1
-            elif stk[-1]!=s[i]:
-                stk.append(s[i])
-                i+=1
+            if not stk:
+                stk.append(ch)
+            elif stk[-1] != ch:
+                stk.append(ch)
             else:
                 stk.pop()
-                i+=1
 
-        return ''.join(stk)             
-        
+        return ''.join(stk)                
