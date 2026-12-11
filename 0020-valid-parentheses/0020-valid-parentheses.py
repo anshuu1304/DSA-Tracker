@@ -3,24 +3,17 @@ class Solution:
 
         stack = []
 
-        mapping = {
+        mapping = {')':'(', '}':'{', ']':'['}
 
-            ')':'(',
-            '}':'{',
-            ']':'['
-        }
-
-        for ch in s :
+        for ch in s:
 
             if ch in '(,{,[':
                 stack.append(ch)
             else:
-
                 if not stack or stack[-1] != mapping[ch]:
                     return False
                 else:
                     stack.pop()
 
-        return len(stack) == 0                    
-
+        return len(stack) == 0                   
         
