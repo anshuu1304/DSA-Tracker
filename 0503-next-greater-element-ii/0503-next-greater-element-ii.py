@@ -3,19 +3,18 @@ class Solution:
 
         n = len(nums)
         res = [-1]*n
-        stack =[]
+        stack = []
 
-        for i in range(n*2):
+        for i in range(2*n):
 
-            idx = i%n
+            idx = i % n
 
-            while len(stack)>0 and nums[stack[-1]] < nums[idx]:
+            while len(stack) > 0 and nums[stack[-1]] < nums[idx]:
 
                 prev = stack.pop()
-                res[prev] = nums[idx]
+                res[prev] = nums[idx] 
 
             if i < n:
-
                 stack.append(idx)
 
         return res            
