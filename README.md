@@ -134,6 +134,7 @@
 | [0076-minimum-window-substring](https://github.com/anshuu1304/DSA-Tracker/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/anshuu1304/DSA-Tracker/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshuu1304/DSA-Tracker/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/anshuu1304/DSA-Tracker/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -224,6 +225,7 @@
 | [0503-next-greater-element-ii](https://github.com/anshuu1304/DSA-Tracker/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/anshuu1304/DSA-Tracker/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshuu1304/DSA-Tracker/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/anshuu1304/DSA-Tracker/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
